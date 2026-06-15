@@ -1,2 +1,2 @@
-# EL-GIBBOR-
+# EL-GIBBOR
 Sample of login pages 
